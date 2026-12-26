@@ -103,8 +103,6 @@ The recording documents one completed trial. Camera registration for this clip a
 - **Project team** · Irmak Şahbudak and Tuna
 - **Thesis advisor** · Ali Can Erüst
 
-We thank **Muğla Milli Teknoloji Atölyesi** and **Ayşe Hoca** for their technical support throughout the project.
-
 ## Source Code Availability
 
 The source code will be made publicly available following the completion of the thesis process.
