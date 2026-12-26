@@ -100,7 +100,7 @@ The recording documents one completed trial. Camera registration for this clip a
 
 ## Project Team and Acknowledgments
 
-- **Project team** · Irmak Şahbudak and Tuna
+- **Project team** · Irmak Şahbudak and Tunahan Bekar
 - **Thesis advisor** · Ali Can Erüst
 
 ## Source Code Availability
